@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CarTracker.Api/CarTracker.Api.csproj" />
+    <Project Path="src/CarTracker.Application/CarTracker.Application.csproj" />
+    <Project Path="src/CarTracker.Domain/CarTracker.Domain.csproj" />
+    <Project Path="src/CarTracker.Infrastructure/CarTracker.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CarTracker.IntegrationTests/CarTracker.IntegrationTests.csproj" />
+    <Project Path="tests/CarTracker.UnitTests/CarTracker.UnitTests.csproj" />
+  </Folder>
+</Solution>
